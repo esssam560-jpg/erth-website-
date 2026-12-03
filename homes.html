@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>المنازل | إرْث</title>
+<meta name="description" content="بيوت منفردة على أراضٍ واسعة، بخصوصية تامة وتفاصيل مدروسة.">
+<meta property="og:title" content="المنازل | إرْث"><meta property="og:image" content="img/hero.webp">
+<link rel="preload" href="fonts/ibm-plex-sans-arabic-300-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="homes">
+
+<main>
+<div class="page-h" data-theme="light"><div class="wrap">
+  <h1>المنازل</h1><p class="lead">بيوت منفردة على أراضٍ واسعة، بخصوصية تامة وتفاصيل مدروسة.</p>
+</div></div>
+<section style="padding-top:20px"><div class="wrap">
+  <div class="fbar">
+    <div class="chips"><button class="chip c-city on" data-v="all">الكل</button><button class="chip c-city" data-v="جدّة">جدّة</button></div>
+    <div class="chips"><button class="chip c-status on" data-v="all">كل الحالات</button><button class="chip c-status" data-v="available">متاح الآن</button><button class="chip c-status" data-v="building">قيد الإنشاء</button></div>
+    <div class="sp"></div>
+    <button class="btn line sm" id="advBtn">تخصيص البحث</button>
+    <button class="btn line sm" id="savedBtn">اختياراتي (0)</button>
+    <label for="sort" style="display:none">الترتيب</label>
+    <select class="sel-sort" id="sort" aria-label="الترتيب"><option value="def">ترتيب إرث</option><option value="lo">الأقل سعرًا</option><option value="hi">الأعلى سعرًا</option></select>
+  </div>
+  <div class="adv" id="adv">
+    <div><label for="f-type">نوع البيت</label><select id="f-type"><option value="all">الكل</option><option>فيلا</option><option>قصر</option></select></div>
+    <div><label for="f-bed">غرف النوم (على الأقل)</label><select id="f-bed"><option value="0">الكل</option><option>5</option><option>6</option><option>7</option><option>8</option></select></div>
+    <div><label for="f-max">أعلى سعر: <output id="f-out" class="num">30,000,000</output> <i class="sar" aria-label="ريال"></i></label><input type="range" id="f-max" min="10000000" max="30000000" step="500000" value="30000000"></div>
+  </div>
+  <div class="rescount" id="count"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+</main>
+<div id="lb" aria-hidden="true"><button class="x" aria-label="إغلاق">×</button><button class="p" aria-label="التالي">‹</button><button class="nx" aria-label="السابق">›</button><img alt=""></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body></html>
